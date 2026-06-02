@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1780429061338",
+    "title": "teclado parou",
+    "description": "parou",
+    "status": "Aberto"
+  },
+  {
+    "id": "1780429537921",
+    "title": "Espelhamento lento demais",
+    "description": "Espelhamento de tela funcionando meio mal, o delay tem atrapalhado",
+    "status": "Aberto"
+  },
+  {
+    "id": "1780429606669",
+    "title": "Monitor desligando",
+    "description": "O monitor apresenta desligamentos repentinos quando superaquece",
+    "status": "Aberto"
+  }
+]
